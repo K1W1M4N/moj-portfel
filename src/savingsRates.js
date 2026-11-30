@@ -1,6 +1,6 @@
 // savingsRates.js
 // Automatycznie generowane przez fetch_savings_rates.py
-// Ostatnia aktualizacja: 2026-11-23 20:48
+// Ostatnia aktualizacja: 2026-11-30 21:54
 // Źródła: Moneteo.com, Bankier.pl, Comperia.pl, oficjalne strony banków
 
 export const SAVINGS_RATES_DB = {
@@ -42,8 +42,8 @@ export const SAVINGS_RATES_DB = {
       rateStandard: 0.86,
       ratePromo: 7.0,
       promoLimit: 100000,
-      promoDays: 6,
-      promoEndDate: "2026-11-13",
+      promoDays: 4,
+      promoEndDate: "2026-11-27",
       promoConditions: null,
       promoConditionsList: [],
       requiresROR: true,
