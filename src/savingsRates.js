@@ -1,11 +1,26 @@
 // savingsRates.js
 // Automatycznie generowane przez fetch_savings_rates.py
-// Ostatnia aktualizacja: 2026-11-30 21:54
+// Ostatnia aktualizacja: 2026-12-07 22:24
 // Źródła: Moneteo.com, Bankier.pl, Comperia.pl, oficjalne strony banków
 
 export const SAVINGS_RATES_DB = {
-  lastUpdated: "2026-11",
+  lastUpdated: "2026-12",
   accounts: [
+    {
+      bank: "Ranking Kont Oszczędnościowych – Grudzień 2026 r.",
+      name: "Ranking Kont Oszczędnościowych – Grudzień 2026 r.",
+      rateStandard: 0.86,
+      ratePromo: 19.0,
+      promoLimit: 100000,
+      promoDays: 6,
+      promoEndDate: "2026-12-07",
+      promoConditions: null,
+      promoConditionsList: [],
+      requiresROR: true,
+      isNew: true,
+      addedDate: "2026-12-07",
+      url: "",
+    },
     {
       bank: "Nest Konto Oszczędnościowe",
       name: "Oprocentowanie rachunków oszczędnościowych",
@@ -34,21 +49,6 @@ export const SAVINGS_RATES_DB = {
       requiresROR: false,
       isNew: false,
       addedDate: "2026-09-14",
-      url: "",
-    },
-    {
-      bank: "Ranking Kont Oszczędnościowych – Listopad 2026 r.",
-      name: "Ranking Kont Oszczędnościowych – Listopad 2026 r.",
-      rateStandard: 0.86,
-      ratePromo: 7.0,
-      promoLimit: 100000,
-      promoDays: 4,
-      promoEndDate: "2026-11-27",
-      promoConditions: null,
-      promoConditionsList: [],
-      requiresROR: true,
-      isNew: false,
-      addedDate: "2026-11-02",
       url: "",
     },
     {
